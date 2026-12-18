@@ -1,17 +1,24 @@
-# fluentmotion
 
-A new Flutter project.
+# Fluent Motion
 
-## Getting Started
+**Say it, see it signed.**
 
-This project is a starting point for a Flutter application.
+The Fluent Motion App is a mobile application designed to take in natural language English and provide real-time sign language interpretation of what is being siad.
 
-A few resources to get you started if this is your first Flutter project:
+It forms part of the wider Tiketi digital transportation ecosystem, enabling drivers to manage assigned trips, facilitate passenger boarding, and share live journey information.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Core Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Spoken Language to Sign Language:** Converting natural spoken English to sign language..
+
+## Project Status
+
+Under development.
+
+---
+
+## Copyright
+
+Copyright (c) 2026 Justin Towa. All rights reserved.
+
+This repository is publicly visible for viewing purposes only. No part of this code may be copied, modified, redistributed, or used without explicit written permission from the copyright owner.
